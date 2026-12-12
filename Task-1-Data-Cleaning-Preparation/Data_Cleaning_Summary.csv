@@ -1,0 +1,7 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,541909,536641
+Total Columns,8,13
+Missing Values,136534,135037
+Missing Product Descriptions,1454,0
+Duplicate Records,5268,0
+Descriptions with Extra Spaces,113453,0
