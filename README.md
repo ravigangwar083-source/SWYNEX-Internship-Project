@@ -47,7 +47,7 @@ within this repository.
 
 | Task | Project Title | Status |
 |---|---|---|
-| Task 01 | Data Cleaning & Preparation | ✅ Completed |
+| Task 01 | [Data Cleaning & Preparation](./Task-1-Data-Cleaning-Preparation/) | ✅ Completed |
 
 > Additional tasks will be added as the internship progresses.
 
