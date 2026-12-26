@@ -54,6 +54,10 @@ within this repository.
 ---
 
 ## ✅ Task 01 – Data Cleaning & Preparation
+## ✅ Task 02 – Exploratory data Analysis
+## ✅ Task 03 – interactive Sales Dashboard
+
+
 
 ### Project Overview
 
